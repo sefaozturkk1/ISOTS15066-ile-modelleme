@@ -1,0 +1,38 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/universal_robots/protos/UR5e.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/sick/protos/SickS300.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.3763976730538219 -0.7308787088715404 0.5693339131282612 4.812541798144168
+  position -0.6909901386243522 1.0509058824889896 1.973042371198588
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+}
+UR5e {
+}
+WoodenBox {
+  translation -0.43 0.39 0.09
+  rotation 0 0 1 4.692820414042842e-06
+  size 0.1 0.1 0.1
+}
+Robot {
+  translation 0.348195 0.390741 0.13
+  rotation 2.3464099999558937e-06 -5.664739999893518e-06 0.9999999999812026 -0.785395307179586
+  children [
+    SickS300 {
+      name "lidar"
+    }
+  ]
+  controller "lidar_sender"
+}

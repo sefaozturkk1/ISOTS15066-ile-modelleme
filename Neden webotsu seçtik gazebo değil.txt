@@ -1,0 +1,18 @@
+Bu projeyi hayata geçirmek için Webots çok daha doğru bir tercih olacaktır. İşte nedenleri:
+Neden Webots?
+
+    Görsel ve Pratik Arayüz: Sahnede bir UR5 robot kolu ve bir LiDAR sensörü kurmak Webots'ta adeta bir form uygulaması tasarlamak gibi görsel ve sezgiseldir. Sürükle-bırak mantığıyla menülerden nesneleri eklersin.
+
+    Hızlı Prototipleme: Otomata teorisi ve durum makineleri üzerine kurulu bu projede asıl göstermen gereken şey DFA mantığının (Yeşil/Sarı/Kırmızı durumlarının) robot üzerinde çalışmasıdır. Webots seni fizik motoru ayarlarıyla yormadan doğrudan bu sonuca götürür.
+
+    Python Dostu: Webots'un ROS 2 entegrasyonu (webots_ros2) Python ile kusursuz çalışır. Şu an yazdığımız o dfa_node.py dosyasını çok ufak eklemelerle doğrudan Webots'taki robota bağlayabiliriz.
+
+Neden Gazebo'yu Şimdilik Bekletmeliyiz?
+
+    Dik Öğrenme Eğrisi: Gazebo, ROS 2'nin resmi ve endüstri standardı simülatörüdür. Ancak görsel bir arayüzden ziyade, her şeyi URDF veya SDF adı verilen uzun ve karmaşık XML kodlarıyla (robotun eklemleri, kütlesi, ataleti) tanımlamanı ister.
+
+    Ağır Altyapı: Gazebo çok daha fazla sistem kaynağı tüketir ve tıpkı az önce ROS 2 terminalinde yaşadığımız gibi, altyapısal dosya hatalarına (eksik pluginler, bulunamayan yollar) çok açıktır.
+
+Özetle: Eğer amacın sadece otomata projenin tıkır tıkır çalıştığını 3 boyutlu bir simülasyonda hocalarına ve proje arkadaşlarına göstermekse, Webots sana haftalar kazandırır. Ancak ileride "Ben ağır sanayi tipi robotik yazılımcısı olacağım" dersen Gazebo'yu mutlaka öğrenmen gerekir.
+
+Simülasyon ortamını kurmaya Webots'u indirerek mi başlayalım, yoksa indirmeden önce bilgisayarında kurulu olan ROS 2'ye Webots köprü paketlerini nasıl kuracağımıza mı bakalım?
